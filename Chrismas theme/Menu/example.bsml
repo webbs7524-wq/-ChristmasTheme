@@ -1,0 +1,13 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+    <vertical spacing='2'>
+        <text text='Christmas Theme' align='Center' font-size='7'/>
+        <text text='Ported from the Quest Christmas theme for the PC menu.' align='Center' font-size='3.5'/>
+        <button id='logo-button' text='Custom Logo: On' on-click='toggle-custom-logo'/>
+        <button id='music-button' text='Menu Music: On' on-click='toggle-menu-music'/>
+        <button id='snowflakes-button' text='Snowflakes: On' on-click='toggle-snowflakes'/>
+        <button id='snow-piles-button' text='Snow Piles: On' on-click='toggle-snow-piles'/>
+        <button id='white-env-button' text='White Environment: On' on-click='toggle-white-environment'/>
+        <button text='Refresh Theme Now' on-click='refresh-theme'/>
+        <text id='status-text' text='' font-size='3.5' align='Center'/>
+    </vertical>
+</bg>
